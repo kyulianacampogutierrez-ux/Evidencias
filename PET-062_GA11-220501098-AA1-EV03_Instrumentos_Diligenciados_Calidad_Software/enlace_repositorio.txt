@@ -1,0 +1,35 @@
+================================================================================
+SERVICIO NACIONAL DE APRENDIZAJE - SENA
+CENTRO DE TELEINFORMÁTICA Y PRODUCCIÓN INDUSTRIAL (CTPI) - REGIONAL CAUCA
+TECNÓLOGO EN ANÁLISIS Y DESARROLLO DE SOFTWARE (ADSO) - FICHA: 3186681
+================================================================================
+EVIDENCIA: GA11-220501098-AA1-EV03: Diseño y diligenciamiento de instrumentos para
+documentar procesos de calidad del software.
+COMPETENCIA: 220501098 - Controlar la calidad del servicio de software de acuerdo con
+los estándares técnicos
+FASE DEL PROYECTO: Fase 5 - Evaluación (AP9 / AP11)
+APRENDIZ: Karen Yuliana Campo
+PROYECTO: Sistema de Gestión Gastronómica "Pizzería Gourmet Bella Italia Popayán"
+================================================================================
+
+ENLACE AL REPOSITORIO OFICIAL GITHUB:
+https://github.com/kyulianacampogutierrez-ux/Evidencias/tree/main/PET-062_GA11-220501098-AA1-EV03_Instrumentos_Diligenciados_Calidad_Software
+
+CARPETA LOCAL DE ARTEFACTOS Y ENTREGA ZAJUNA:
+file:///home/danilo/Escritorio/Karen/SENA/ENTREGA_ZAJUNA_GA11-220501098-AA1-EV03/
+
+DOCUMENTOS ENTREGABLES DE LA EVIDENCIA:
+- PDF Formal Maquetado: GA11-220501098-AA1-EV03_Instrumentos_Diligenciados_Calidad_Software.pdf
+- Documento Word Editable: GA11-220501098-AA1-EV03_Instrumentos_Diligenciados_Calidad_Software.docx
+- Documento Fuente en Markdown: INSTRUMENTOS_DILIGENCIADOS_CALIDAD_SOFTWARE.md
+- Paquete ZIP Oficial de Entrega: KARENCAMPO_AA1_EV03_GUIA11.zip
+
+INSTRUMENTOS DE CALIDAD COMPLETAMENTE DILIGENCIADOS CON DATOS REALES:
+1. INS-PSP-01: Registro de Tiempos de Trabajo (12 sesiones cronometradas, 38.33 horas netas).
+2. INS-PSP-02: Registro de Defectos (22 defectos detectados y removidos bajo taxonomía SEI 10-100).
+3. INS-PSP-03: Resumen del Plan de Proyecto Personal (LOC 3,680, DRE = 100%, Densidad = 5.97 def/KLOC).
+4. INS-CHK-REQ: Lista de Chequeo de Calidad de Requisitos (ISO 29148 / BDD Gherkin en 4 módulos).
+5. INS-CHK-REV: Lista de Chequeo de Revisión de Código por Pares (PR #42 auditado con Clean Code y OWASP).
+6. INS-PLN-TST: Matriz de Ejecución de Pruebas (8 pruebas unitarias/integración/UAT aprobadas al 100%).
+7. INS-CHK-DEP: Lista de Chequeo de Despliegue y DevOps (Contenedores Docker Alpine y Healthcheck OK).
+================================================================================
