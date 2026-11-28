@@ -1,0 +1,42 @@
+================================================================================
+SERVICIO NACIONAL DE APRENDIZAJE - SENA
+CENTRO DE TELEINFORMÁTICA Y PRODUCCIÓN INDUSTRIAL (CTPI) - REGIONAL CAUCA
+TECNÓLOGO EN ANÁLISIS Y DESARROLLO DE SOFTWARE (ADSO) - FICHA: 3186681
+================================================================================
+EVIDENCIA: GA11-220501098-AA1-EV02: Aplicación de buenas prácticas de calidad
+documentadas en las disciplinas de calidad de software.
+COMPETENCIA: 220501098 - Controlar la calidad del servicio de software de acuerdo con
+los estándares técnicos
+FASE DEL PROYECTO: Fase 5 - Evaluación (AP9 / AP11)
+APRENDIZ: Karen Yuliana Campo
+PROYECTO: Sistema de Gestión Gastronómica "Pizzería Gourmet Bella Italia Popayán"
+================================================================================
+
+ENLACE AL REPOSITORIO OFICIAL GITHUB:
+https://github.com/kyulianacampogutierrez-ux/Evidencias/tree/main/PET-061_GA11-220501098-AA1-EV02_Buenas_Practicas_Calidad_Disciplinas_Software
+
+CARPETA LOCAL DE ARTEFACTOS Y ENTREGA ZAJUNA:
+file:///home/danilo/Escritorio/Karen/SENA/ENTREGA_ZAJUNA_GA11-220501098-AA1-EV02/
+
+DOCUMENTOS DEL DISEÑO DE INSTRUMENTOS Y BUENAS PRÁCTICAS:
+- PDF Formal Maquetado: GA11-220501098-AA1-EV02_Diseno_Instrumentos_Buenas_Practicas_Calidad.pdf
+- Documento Word Editable: GA11-220501098-AA1-EV02_Diseno_Instrumentos_Buenas_Practicas_Calidad.docx
+- Documento Fuente en Markdown: DISENO_INSTRUMENTOS_BUENAS_PRACTICAS_CALIDAD.md
+- Paquete ZIP Oficial de Entrega: KARENCAMPO_AA1_EV02_GUIA11.zip
+
+INSTRUMENTOS DE CALIDAD DISEÑADOS Y FORMALIZADOS:
+1. INS-PSP-01: Formato de Registro de Tiempos de Trabajo (Time Recording Log - PSP Nivel 0).
+2. INS-PSP-02: Formato de Registro de Defectos (Defect Recording Log - Taxonomía SEI 10-100).
+3. INS-PSP-03: Resumen del Plan de Proyecto Personal (Project Plan Summary - LOC, Horas, DRE).
+4. INS-CHK-REQ: Lista de Chequeo de Calidad de Requisitos (ISO/IEC/IEEE 29148 / BDD Gherkin).
+5. INS-CHK-REV: Lista de Chequeo de Revisión de Código por Pares (Clean Code / OWASP Top 10).
+6. INS-PLN-TST: Matriz de Especificación de Pruebas Unitarias y de Integración (ISO 29119).
+7. INS-CHK-DEP: Lista de Chequeo de Despliegue y Pase a Producción (DevOps / Docker).
+
+BUENAS PRÁCTICAS COMPILADAS POR DISCIPLINA:
+- Requisitos: Criterios BDD en Historias de Usuario y Definition of Ready (DoR).
+- Arquitectura: Clean Architecture y principios SOLID (SRP, DIP).
+- Construcción: Clean Code, estándares PEP 8/ESLint y revisiones por pares obligatorias.
+- Testing: Desarrollo Guiado por Pruebas (TDD) y cobertura de código >= 85%.
+- Configuración y DevOps: Commits semánticos y contenedores Docker inmutables.
+================================================================================
