@@ -1,0 +1,35 @@
+================================================================================
+SERVICIO NACIONAL DE APRENDIZAJE - SENA
+CENTRO DE TELEINFORMÁTICA Y PRODUCCIÓN INDUSTRIAL (CTPI) - REGIONAL CAUCA
+TECNÓLOGO EN ANÁLISIS Y DESARROLLO DE SOFTWARE (ADSO) - FICHA: 3186681
+================================================================================
+EVIDENCIA: GA11-220501098-AA2-EV01: Creación de informe con los resultados del comportamiento del software.
+COMPETENCIA: 220501098 - Controlar la calidad del servicio de software de acuerdo con
+los estándares técnicos
+FASE DEL PROYECTO: Fase 5 - Evaluación (AP9 / AP11)
+APRENDIZ: Karen Yuliana Campo
+PROYECTO: Sistema de Gestión Gastronómica "Pizzería Gourmet Bella Italia Popayán"
+================================================================================
+
+ENLACE AL REPOSITORIO OFICIAL GITHUB:
+https://github.com/kyulianacampogutierrez-ux/Evidencias/tree/main/PET-064_GA11-220501098-AA2-EV01_Informe_Resultados_Comportamiento_Software
+
+CARPETA LOCAL DE ARTEFACTOS Y ENTREGA ZAJUNA:
+file:///home/danilo/Escritorio/Karen/SENA/ENTREGA_ZAJUNA_GA11-220501098-AA2-EV01/
+
+DOCUMENTOS ENTREGABLES DE LA EVIDENCIA:
+- PDF Formal Maquetado: GA11-220501098-AA2-EV01_Informe_Resultados_Comportamiento_Software.pdf
+- Documento Word Editable: GA11-220501098-AA2-EV01_Informe_Resultados_Comportamiento_Software.docx
+- Documento Fuente en Markdown: INFORME_RESULTADOS_COMPORTAMIENTO_SOFTWARE.md
+- Paquete ZIP Oficial de Entrega: KARENCAMPO_AA2_EV01_GUIA11.zip
+
+RESULTADOS TÉCNICOS DESTACADOS EN EL INFORME:
+- Evaluación exhaustiva de Requisitos No Funcionales (RNF-01 a RNF-07) con cumplimiento del 100%.
+- Baterías de Pruebas Ejecutadas:
+  1. Rendimiento y Carga HTTP: 154.2 RPS, Latencia P50 de 42.1 ms, Promedio de 48.6 ms (SLA <= 200 ms).
+  2. Concurrencia y Transaccionalidad ACID: 100% integridad atómica en reserva de masas pipianas, 0 sobreventas.
+  3. Latencia en Tiempo Real WebSockets KDS: 78.4 ms de tránsito, semáforo visual y reconexión en 1.2s.
+  4. Seguridad OWASP Top 10: Protección contra SQLi, XSS, rate limiting en PIN con HTTP 429 y JWT validado.
+  5. Disponibilidad y Disaster Recovery: Recuperación automática en 3.8s tras kill de contenedor, uptime 99.9%.
+- Caracterización completa de recursos: Equipo evaluador, métricas, ponderación (100%), fidelidades y criterios de aprobación.
+================================================================================
