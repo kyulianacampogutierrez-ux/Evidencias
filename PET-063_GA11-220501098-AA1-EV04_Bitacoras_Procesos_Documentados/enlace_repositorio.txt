@@ -1,0 +1,39 @@
+================================================================================
+SERVICIO NACIONAL DE APRENDIZAJE - SENA
+CENTRO DE TELEINFORMÁTICA Y PRODUCCIÓN INDUSTRIAL (CTPI) - REGIONAL CAUCA
+TECNÓLOGO EN ANÁLISIS Y DESARROLLO DE SOFTWARE (ADSO) - FICHA: 3186681
+================================================================================
+EVIDENCIA: GA11-220501098-AA1-EV04: Bitácoras con los procesos documentados.
+COMPETENCIA: 220501098 - Controlar la calidad del servicio de software de acuerdo con
+los estándares técnicos
+FASE DEL PROYECTO: Fase 5 - Evaluación (AP9 / AP11)
+APRENDIZ: Karen Yuliana Campo
+PROYECTO: Sistema de Gestión Gastronómica "Pizzería Gourmet Bella Italia Popayán"
+================================================================================
+
+ENLACE AL REPOSITORIO OFICIAL GITHUB:
+https://github.com/kyulianacampogutierrez-ux/Evidencias/tree/main/PET-063_GA11-220501098-AA1-EV04_Bitacoras_Procesos_Documentados
+
+CARPETA LOCAL DE ARTEFACTOS Y ENTREGA ZAJUNA:
+file:///home/danilo/Escritorio/Karen/SENA/ENTREGA_ZAJUNA_GA11-220501098-AA1-EV04/
+
+DOCUMENTOS ENTREGABLES DE LA EVIDENCIA:
+- PDF Formal Maquetado: GA11-220501098-AA1-EV04_Bitacora_Procesos_Desarrollo_Software.pdf
+- Documento Word Editable: GA11-220501098-AA1-EV04_Bitacora_Procesos_Desarrollo_Software.docx
+- Documento Fuente en Markdown: BITACORA_PROCESOS_DESARROLLO_SOFTWARE.md
+- Paquete ZIP Oficial de Entrega: KARENCAMPO_AA1_EV04_GUIA11.zip
+
+REGISTROS TÉCNICOS DOCUMENTADOS EN LA BITÁCORA:
+- 12 Entradas cronológicas exhaustivas (BIT-01 a BIT-12) cubriendo todo el ciclo de desarrollo.
+- Registro pormenorizado de objetivos, avances, obstáculos encontrados y soluciones implementadas.
+- Matriz de Decisiones Técnicas y de Arquitectura (ADR-01 a ADR-08):
+  * ADR-01: Control de acceso RBAC estricto.
+  * ADR-02: Normalización en 3FN y claves con ON DELETE RESTRICT.
+  * ADR-03: Persistencia de intentos fallidos en backend con HTTP 429.
+  * ADR-04: Transacciones atómicas ACID (BEGIN/COMMIT/ROLLBACK) en PostgreSQL.
+  * ADR-05: Reconexión con retroceso exponencial y heartbeat en WebSockets.
+  * ADR-06: Liquidación tributaria DIAN con bases gravables independientes.
+  * ADR-07: Bloqueo transaccional de cobros mixtos incompletos.
+  * ADR-08: Multi-stage build en Linux Alpine reduciendo imagen a 142 MB (ahorro 82%).
+- Checkpoints de calidad superados conforme a ISO 29110, ISO 29119 y UAT al 100%.
+================================================================================
