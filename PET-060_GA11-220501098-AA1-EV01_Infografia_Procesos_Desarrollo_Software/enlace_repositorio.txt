@@ -1,0 +1,49 @@
+================================================================================
+SERVICIO NACIONAL DE APRENDIZAJE - SENA
+CENTRO DE TELEINFORMÁTICA Y PRODUCCIÓN INDUSTRIAL (CTPI) - REGIONAL CAUCA
+TECNÓLOGO EN ANÁLISIS Y DESARROLLO DE SOFTWARE (ADSO) - FICHA: 3186681
+================================================================================
+EVIDENCIA: GA11-220501098-AA1-EV01: Infografía procesos de desarrollo del software.
+COMPETENCIA: 220501098 - Controlar la calidad del servicio de software de acuerdo con
+los estándares técnicos
+FASE DEL PROYECTO: Fase 5 - Evaluación (AP9 / AP11)
+APRENDIZ: Karen Yuliana Campo
+PROYECTO: Sistema de Gestión Gastronómica "Pizzería Gourmet Bella Italia Popayán"
+================================================================================
+
+ENLACE AL REPOSITORIO OFICIAL GITHUB:
+https://github.com/kyulianacampogutierrez-ux/Evidencias/tree/main/PET-060_GA11-220501098-AA1-EV01_Infografia_Procesos_Desarrollo_Software
+
+CARPETA LOCAL DE ARTEFACTOS Y ENTREGA ZAJUNA:
+file:///home/danilo/Escritorio/Karen/SENA/ENTREGA_ZAJUNA_GA11-220501098-AA1-EV01/
+
+ENTREGABLES OFICIALES DE LA EVIDENCIA:
+1. Infografía Oficial Gráfica (PDF Vectorial de Alta Resolución):
+   - GA11-220501098-AA1-EV01_Infografia_Procesos_Desarrollo_Software.pdf
+2. Infografía Oficial en Imagen Ultra HD (PNG):
+   - GA11-220501098-AA1-EV01_Infografia_Procesos_Desarrollo_Software.png
+3. Documento Técnico Explicativo de Soporte (PDF Maquetado):
+   - GA11-220501098-AA1-EV01_Documento_Caracterizacion_Procesos_Calidad.pdf
+4. Documento Técnico Editable en Word (DOCX):
+   - GA11-220501098-AA1-EV01_Documento_Caracterizacion_Procesos_Calidad.docx
+5. Documento Técnico Fuente en Markdown:
+   - INFOGRAFIA_PROCESOS_DESARROLLO_SOFTWARE.md
+6. Paquete Comprimido Oficial de Entrega:
+   - KARENCAMPO_AA1_EV01_GUIA11.zip
+
+CONTENIDO METODOLÓGICO Y TÉCNICO INCLUIDO:
+- Fundamentos de Calidad: Calidad de Proceso (QA) vs Calidad de Producto (QC).
+- Principios de Calidad de Software y Pirámide del Costo de la Calidad (CoQ).
+- Ciclo de Vida del Software (SDLC) con 6 Compuertas de Calidad (Quality Gates):
+  * Requisitos (IEEE 830 / ISO 29148), Arquitectura (ISO 42010), Codificación (Clean Code),
+    Testing (ISO 29119), Despliegue CI/CD (Docker) y Operación (SLA / APM).
+- Cuadrante de Modelos de Referencia:
+  * CMMI-DEV v2.0 (Escala de 5 niveles de madurez).
+  * ISO/IEC 12207 (Procesos primarios, de soporte y organizacionales).
+  * ISO/IEC 29110 (Perfiles para Muy Pequeñas Entidades - VSEs).
+  * Marcos Ágiles: Scrum (DoD / DoR) y Extreme Programming (TDD y Refactoring).
+- Pirámide de Pruebas de Software (Unitarias 70%, Integración 20%, E2E 10% y UAT).
+- Dashboard de Métricas: Cobertura >= 85%, Test Pass 100%, DRE >= 95%, MTTR < 30 min.
+- Caso Aplicado "Pizzería Bella Italia Popayán" con capturas reales de los 4 módulos:
+  * Login seguro con PIN, Terminal POS táctil, Monitor KDS de cocina y Facturación DIAN.
+================================================================================
