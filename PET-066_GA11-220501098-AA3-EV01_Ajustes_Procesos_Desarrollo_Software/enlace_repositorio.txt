@@ -1,0 +1,61 @@
+================================================================================
+SERVICIO NACIONAL DE APRENDIZAJE - SENA
+CENTRO DE TELEINFORMÁTICA Y PRODUCCIÓN INDUSTRIAL (CTPI) - REGIONAL CAUCA
+TECNÓLOGO EN ANÁLISIS Y DESARROLLO DE SOFTWARE (ADSO) - FICHA: 3186681
+================================================================================
+EVIDENCIA: GA11-220501098-AA3-EV01: Realiza ajustes en los procesos de desarrollo.
+COMPETENCIA: 220501098 - Controlar la calidad del servicio de software de acuerdo con
+             los estándares técnicos.
+ACTIVIDAD: GA11-220501098-AA3 - Ajustar procesos del desarrollo de software, según
+           los resultados de la verificación.
+FASE DEL PROYECTO: Fase 5 - Evaluación (AP9 / AP11)
+APRENDIZ: Karen Yuliana Campo
+PROYECTO: Sistema de Gestión Gastronómica "Pizzería Gourmet Bella Italia Popayán"
+================================================================================
+
+ENLACE AL REPOSITORIO OFICIAL GITHUB:
+https://github.com/kyulianacampogutierrez-ux/Evidencias/tree/main/PET-066_GA11-220501098-AA3-EV01_Ajustes_Procesos_Desarrollo_Software
+
+CARPETA LOCAL DE ARTEFACTOS Y ENTREGA ZAJUNA:
+file:///home/danilo/Escritorio/Karen/SENA/ENTREGA_ZAJUNA_GA11-220501098-AA3-EV01/
+
+DOCUMENTOS ENTREGABLES DE LA EVIDENCIA:
+- PDF Formal Maquetado: GA11-220501098-AA3-EV01_Ajustes_Procesos_Desarrollo_Software.pdf
+- Documento Word Editable: GA11-220501098-AA3-EV01_Ajustes_Procesos_Desarrollo_Software.docx
+- Documento Fuente en Markdown: AJUSTES_PROCESOS_DESARROLLO_SOFTWARE.md
+- Paquete ZIP Oficial de Entrega: KARENCAMPO_AA3_EV01_GUIA11.zip
+
+INSUMOS DE TRAZABILIDAD UTILIZADOS:
+- GA11-220501098-AA1-EV01: caracterización de los procesos de desarrollo.
+- GA11-220501098-AA1-EV02 / EV03: buenas prácticas e instrumentos de calidad aplicados.
+- GA11-220501098-AA1-EV04: bitácoras BIT-01 a BIT-12 y ADR-01 a ADR-08.
+- GA11-220501098-AA2-EV01: resultados del comportamiento del software y pruebas no funcionales.
+- GA11-220501098-AA2-EV02: informe de experiencias y lecciones aprendidas LA-01 a LA-10.
+- GA11-220501098-AA3-EV02: verificaciones de condiciones de calidad del producto ajustado.
+
+DIAGNÓSTICO QUE ORIGINA EL AJUSTE (HALLAZGOS H-01 A H-08):
+- H-01: 59% de los defectos fueron errores de chequeo y lógica visibles en diseño.
+- H-02: requisitos ambiguos generaron 45% de retrabajo en el módulo de comandas.
+- H-03: 6 incidentes críticos detectados en etapas avanzadas del ciclo.
+- H-04: cobertura inicial del 41% sin umbral mínimo obligatorio.
+- H-05: despliegues manuales con 4 intervenciones propensas a error.
+- H-06: gestión de configuración informal y sin versionado del proceso.
+- H-07: ADR redactados a posteriori en lugar de decisiones vivas.
+- H-08: matriz de trazabilidad reconstruida al final del ciclo.
+
+AJUSTES APLICADOS AL PROCESO (V1.0 -> V2.0):
+- Secuencia: de 7 fases lineales a 6 fases con 6 puertas de calidad (G1 a G6).
+- Operativo: matriz RACI, ceremonias, DoR/DoD, límites WIP y ciclo de vida del defecto.
+- Técnico: pipeline de 5 etapas, ganchos de Git, cobertura mínima 85%, contenedores sin root.
+- Documental: 8 solicitudes RCC, 5 decisiones PADR y control de versiones del proceso.
+
+COMPORTAMIENTO DEL PROCESO AJUSTADO:
+1. Eficacia de remoción de defectos (DRE): 62.5% -> 100%.
+2. Cobertura de pruebas: 41.0% -> 87.4%.
+3. Defectos escapados a producción: 3 -> 0.
+4. Retrabajo por requisitos ambiguos: 45% -> 18%.
+5. Defectos detectados en revisión de diseño: 0 -> 14.
+6. Lead time por historia: 6.5 d -> 3.2 d.
+7. Frecuencia de despliegue: 1 -> 5 por semana.
+8. Tiempo de integración: 8 min -> 4 min 20 s.
+================================================================================
