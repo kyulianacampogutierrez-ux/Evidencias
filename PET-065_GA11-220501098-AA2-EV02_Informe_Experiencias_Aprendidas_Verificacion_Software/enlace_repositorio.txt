@@ -1,0 +1,45 @@
+================================================================================
+SERVICIO NACIONAL DE APRENDIZAJE - SENA
+CENTRO DE TELEINFORMÁTICA Y PRODUCCIÓN INDUSTRIAL (CTPI) - REGIONAL CAUCA
+TECNÓLOGO EN ANÁLISIS Y DESARROLLO DE SOFTWARE (ADSO) - FICHA: 3186681
+================================================================================
+EVIDENCIA: GA11-220501098-AA2-EV02: Realizar informe de las experiencias aprendidas
+           en el proceso de verificación del software.
+COMPETENCIA: 220501098 - Controlar la calidad del servicio de software de acuerdo con
+             los estándares técnicos.
+ACTIVIDAD: GA11-220501098-AA2 - Realizar el informe de evaluación de la calidad de
+           software y bitácora de lecciones aprendidas.
+FASE DEL PROYECTO: Fase 5 - Evaluación (AP9 / AP11)
+APRENDIZ: Karen Yuliana Campo
+PROYECTO: Sistema de Gestión Gastronómica "Pizzería Gourmet Bella Italia Popayán"
+================================================================================
+
+ENLACE AL REPOSITORIO OFICIAL GITHUB:
+https://github.com/kyulianacampogutierrez-ux/Evidencias/tree/main/PET-065_GA11-220501098-AA2-EV02_Informe_Experiencias_Aprendidas_Verificacion_Software
+
+CARPETA LOCAL DE ARTEFACTOS Y ENTREGA ZAJUNA:
+file:///home/danilo/Escritorio/Karen/SENA/ENTREGA_ZAJUNA_GA11-220501098-AA2-EV02/
+
+DOCUMENTOS ENTREGABLES DE LA EVIDENCIA:
+- PDF Formal Maquetado: GA11-220501098-AA2-EV02_Informe_Experiencias_Aprendidas_Verificacion_Software.pdf
+- Documento Word Editable: GA11-220501098-AA2-EV02_Informe_Experiencias_Aprendidas_Verificacion_Software.docx
+- Documento Fuente en Markdown: INFORME_EXPERIENCIAS_APRENDIDAS_VERIFICACION_SOFTWARE.md
+- Paquete ZIP Oficial de Entrega: KARENCAMPO_AA2_EV02_GUIA11.zip
+
+INSUMOS DE TRAZABILIDAD UTILIZADOS:
+- GA11-220501098-AA1-EV04: bitácoras BIT-01 a BIT-12 y ADR-01 a ADR-08.
+- GA11-220501098-AA2-EV01: resultados de comportamiento, RNF y seguridad OWASP.
+- GA11-220501098-AA1-EV02 / EV03: instrumentos de calidad y buenas prácticas aplicadas.
+
+SÍNTESIS DE LAS 10 LECCIONES APRENDIDAS CAPITALIZADAS:
+1. LA-01 (Requisitos & BDD): Especificación formal en Gherkin eliminando 45% de retrabajo.
+2. LA-02 (Arquitectura de Datos): Integridad referencial con ON DELETE RESTRICT y borrado lógico.
+3. LA-03 (Seguridad & PIN): Rate limiting y bloqueo por HTTP 429 neutralizando ataques de fuerza bruta.
+4. LA-04 (Concurrencia ACID): Transacciones pesimistas SQL evitando sobreventas de masa pipiana.
+5. LA-05 (Tiempo Real WebSockets): Heartbeat y almacenamiento IndexedDB con latencia de 78.4 ms.
+6. LA-06 (Liquidación DIAN): Aritmética entera de centavos y bases gravables independientes.
+7. LA-07 (Pagos Mixtos de Caja): Two-Phase Commit lógico garantizando el cuadre de facturación.
+8. LA-08 (Pool de Conexiones): Sintonización a max: 20 elevando rendimiento a 154.2 RPS.
+9. LA-09 (DevOps & Docker): Multi-stage builds en Linux Alpine reduciendo imagen a 142 MB.
+10. LA-10 (Usabilidad en Campo KDS): Semáforo visual tricolor de cocina reduciendo 80% de errores.
+================================================================================
