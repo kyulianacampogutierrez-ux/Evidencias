@@ -1,0 +1,51 @@
+================================================================================
+SERVICIO NACIONAL DE APRENDIZAJE - SENA
+CENTRO DE TELEINFORMÁTICA Y PRODUCCIÓN INDUSTRIAL (CTPI) - REGIONAL CAUCA
+TECNÓLOGO EN ANÁLISIS Y DESARROLLO DE SOFTWARE (ADSO) - FICHA: 3186681
+================================================================================
+EVIDENCIA: GA11-220501098-AA3-EV02: Documento con las verificaciones de
+           condiciones de calidad del producto de software ajustado.
+COMPETENCIA: 220501098 - Controlar la calidad del servicio de software de acuerdo con
+             los estándares técnicos.
+ACTIVIDAD: GA11-220501098-AA3 - Ajustar procesos del desarrollo de software, según
+           los resultados de la verificación.
+FASE DEL PROYECTO: Fase 5 - Evaluación (AP9 / AP11)
+APRENDIZ: Karen Yuliana Campo
+PROYECTO: Sistema de Gestión Gastronómica "Pizzería Gourmet Bella Italia Popayán"
+================================================================================
+
+ENLACE AL REPOSITORIO OFICIAL GITHUB:
+https://github.com/kyulianacampogutierrez-ux/Evidencias/tree/main/PET-067_GA11-220501098-AA3-EV02_Verificaciones_Calidad_Producto_Ajustado
+
+CARPETA LOCAL DE ARTEFACTOS Y ENTREGA ZAJUNA:
+file:///home/danilo/Escritorio/Karen/SENA/ENTREGA_ZAJUNA_GA11-220501098-AA3-EV02/
+
+DOCUMENTOS ENTREGABLES DE LA EVIDENCIA:
+- PDF Formal Maquetado: GA11-220501098-AA3-EV02_Verificaciones_Calidad_Producto_Ajustado.pdf
+- Documento Word Editable: GA11-220501098-AA3-EV02_Verificaciones_Calidad_Producto_Ajustado.docx
+- Documento Fuente en Markdown: VERIFICACIONES_CALIDAD_PRODUCTO_AJUSTADO.md
+- Paquete ZIP Oficial de Entrega: KARENCAMPO_AA3_EV02_GUIA11.zip
+
+INSUMOS DE TRAZABILIDAD UTILIZADOS:
+- GA11-220501098-AA1-EV01: caracterización de los procesos de desarrollo.
+- GA11-220501098-AA1-EV02 / EV03: buenas prácticas e instrumentos de calidad aplicados.
+- GA11-220501098-AA1-EV04: bitácoras BIT-01 a BIT-12 y ADR-01 a ADR-08.
+- GA11-220501098-AA2-EV01: resultados del comportamiento del software y pruebas no funcionales.
+- GA11-220501098-AA2-EV02: informe de experiencias y lecciones aprendidas LA-01 a LA-10.
+- GA11-220501098-AA3-EV01: ajustes en los procesos de desarrollo (V1.0 -> V2.0).
+
+ESTRUCTURA DE VERIFICACIÓN DEL PRODUCTO AJUSTADO (V2.0):
+- Modelo de calidad: ISO/IEC 25010 (8 características, 31 subcaracterísticas, 24 métricas M-01 a M-24).
+- Bitácora documental: 10 entradas fechadas (del estudio del CF35 a la socialización).
+- Proceso de evaluación: ISO/IEC 29119 en 5 fases con puertas de control.
+- Automatización: Pytest, Vitest, Locust, Trivy, Hadolint, Bandit, Chrome Headless y python-docx.
+
+RESULTADOS Y PLAN DE ACCIONES:
+1. Índice Global de Calidad del producto ajustado: 96,9 / 100 puntos.
+2. Cobertura automatizada de pruebas: 87,4% (umbral >= 85%).
+3. Imagen de contenedor endurecida: 142 MB (vs. 820 MB en V1.0), usuario sin privilegios.
+4. Desempeño sostenido: 154,2 req/s sin errores de timeout.
+5. Acciones correctivas cerradas: 5 de 5 (COR-01 a COR-05) con eficacia verificada.
+6. Acciones preventivas cerradas: 5 de 5 (PRE-01 a PRE-05).
+7. Acciones de mejoramiento programadas: 4 de 4 (MEJ-01 a MEJ-04).
+================================================================================
