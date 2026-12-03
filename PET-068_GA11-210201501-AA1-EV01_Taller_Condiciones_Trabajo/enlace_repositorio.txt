@@ -1,0 +1,40 @@
+================================================================================
+SERVICIO NACIONAL DE APRENDIZAJE - SENA
+CENTRO DE TELEINFORMÁTICA Y PRODUCCIÓN INDUSTRIAL (CTPI) - REGIONAL CAUCA
+TECNÓLOGO EN ANÁLISIS Y DESARROLLO DE SOFTWARE (ADSO) - FICHA: 3186681
+================================================================================
+EVIDENCIA: GA11-210201501-AA1-EV01: Taller.
+COMPETENCIA: 210201501 - Ejercer derechos fundamentales del trabajo en el marco de
+             la Constitución Política y los convenios internacionales.
+ACTIVIDAD: GA11-210201501-AA1 - Comparar las condiciones del trabajo en el
+           devenir histórico, de acuerdo con los derechos fundamentales.
+FASE DEL PROYECTO: Fase 5 - Evaluación
+APRENDIZ: Karen Yuliana Campo
+MUNICIPIO / REGIÓN: Popayán, Cauca, Colombia
+================================================================================
+
+ENLACE AL REPOSITORIO OFICIAL GITHUB:
+https://github.com/kyulianacampogutierrez-ux/Evidencias/tree/main/PET-068_GA11-210201501-AA1-EV01_Taller_Condiciones_Trabajo
+
+CARPETA LOCAL DE ARTEFACTOS Y ENTREGA ZAJUNA:
+file:///home/danilo/Escritorio/Karen/SENA/ENTREGA_ZAJUNA_GA11-210201501-AA1-EV01/
+
+DOCUMENTOS ENTREGABLES DE LA EVIDENCIA:
+- PDF Formal Maquetado: GA11-210201501-AA1-EV01_Taller_Condiciones_Trabajo.pdf
+- Documento Word Editable: GA11-210201501-AA1-EV01_Taller_Condiciones_Trabajo.docx
+- Documento Fuente en Markdown: TALLER_CONDICIONES_TRABAJO.md
+- Paquete ZIP Oficial de Entrega: KARENCAMPO_210201501_AA1_EV01_GUIA11.zip
+
+ESTRUCTURA OBLIGATORIA INCLUIDA (GUÍA 11 GFPI-F-135 V02):
+1. Título y portada institucional SENA CTPI Popayán.
+2. Introducción contextualizada en Popayán y el departamento del Cauca.
+3. Solución de preguntas desde experiencias propias, familiares y comunitarias:
+   - Actividades económicas principales de Popayán y el Cauca.
+   - Características reales del trabajo en el municipio (formalidad vs. informalidad).
+   - Cuatro dimensiones del trabajo: antropológica, sociológica, económica y jurídica.
+   - Síntesis crítica de la lectura «Cambios en el mundo del trabajo».
+   - Selección normativa de mecanismos de protección ciudadana (IE-GA11-210201501-AA1-EV01).
+4. Mapa conceptual: trabajo, precarización, tercerización, deslaboralización y dignidad humana.
+5. Línea de tiempo de los periodos históricos de la producción (Méndez Morales, 1996).
+6. Conclusiones y Bibliografía.
+================================================================================
