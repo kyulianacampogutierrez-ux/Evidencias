@@ -1,0 +1,29 @@
+================================================================================
+SERVICIO NACIONAL DE APRENDIZAJE - SENA
+CENTRO DE TELEINFORMÁTICA Y PRODUCCIÓN INDUSTRIAL (CTPI) - REGIONAL CAUCA
+TECNÓLOGO EN ANÁLISIS Y DESARROLLO DE SOFTWARE (ADSO) - FICHA: 3186681
+================================================================================
+EVIDENCIA: GA11-210201501-AA2-EV02: Foro sobre el convenio colectivo del
+           trabajo y la libertad sindical.
+COMPETENCIA: 210201501 - Ejercer derechos fundamentales del trabajo en el marco de
+             la Constitución Política y los convenios internacionales.
+ACTIVIDAD: GA11-210201501-AA2 - Reconocer los derechos humanos laborales, con
+           base en el estudio de los derechos humanos y fundamentales en el trabajo.
+FASE DEL PROYECTO: Fase 5 - Evaluación
+APRENDIZ: Karen Yuliana Campo
+MUNICIPIO / REGIÓN: Popayán, Cauca, Colombia
+================================================================================
+
+ENLACE AL REPOSITORIO OFICIAL GITHUB:
+https://github.com/kyulianacampogutierrez-ux/Evidencias/tree/main/PET-071_GA11-210201501-AA2-EV02_Foro_Convenio_Colectivo_Libertad_Sindical
+
+CARPETA LOCAL DE ARTEFACTOS Y ENTREGA ZAJUNA:
+file:///home/danilo/Escritorio/Karen/SENA/ENTREGA_ZAJUNA_GA11-210201501-AA2-EV02/
+
+DOCUMENTOS ENTREGABLES DE LA EVIDENCIA:
+- PDF Formal Maquetado: GA11-210201501-AA2-EV02_Foro_Convenio_Colectivo_Libertad_Sindical.pdf
+- Documento Word Editable: GA11-210201501-AA2-EV02_Foro_Convenio_Colectivo_Libertad_Sindical.docx
+- Documento Fuente en Markdown: FORO_CONVENIO_COLECTIVO_LIBERTAD_SINDICAL.md
+- Texto y Réplicas Listas para Zajuna: FORO_PUBLICACION_ZAJUNA.txt
+- Paquete ZIP Oficial de Entrega: KARENCAMPO_210201501_AA2_EV02_GUIA11.zip
+================================================================================
