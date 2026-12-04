@@ -1,0 +1,36 @@
+================================================================================
+SERVICIO NACIONAL DE APRENDIZAJE - SENA
+CENTRO DE TELEINFORMÁTICA Y PRODUCCIÓN INDUSTRIAL (CTPI) - REGIONAL CAUCA
+TECNÓLOGO EN ANÁLISIS Y DESARROLLO DE SOFTWARE (ADSO) - FICHA: 3186681
+================================================================================
+EVIDENCIA: GA11-210201501-AA3-EV01: Mapa mental violación de derechos del trabajo.
+COMPETENCIA: 210201501 - Ejercer derechos fundamentales del trabajo en el marco de
+             la Constitución Política y los convenios internacionales.
+ACTIVIDAD: GA11-210201501-AA3 - Establecer la importancia de los derechos de los
+           pueblos, de la solidaridad y la paz, de acuerdo con los indicadores
+           de desarrollo humano.
+FASE DEL PROYECTO: Fase 5 - Evaluación
+APRENDIZ: Karen Yuliana Campo
+MUNICIPIO / REGIÓN: Popayán, Cauca, Colombia
+================================================================================
+
+ENLACE AL REPOSITORIO OFICIAL GITHUB:
+https://github.com/kyulianacampogutierrez-ux/Evidencias/tree/main/PET-074_GA11-210201501-AA3-EV01_Mapa_Mental_Violacion_Derechos
+
+CARPETA LOCAL DE ARTEFACTOS Y ENTREGA ZAJUNA:
+file:///home/danilo/Escritorio/Karen/SENA/ENTREGA_ZAJUNA_GA11-210201501-AA3-EV01/
+
+DOCUMENTOS ENTREGABLES (EXTENSIÓN: 2 HOJAS EXACTAS):
+- PDF Formal (2 hojas): GA11-210201501-AA3-EV01_Mapa_Mental_Violacion_Derechos.pdf
+- Word Editable (2 hojas): GA11-210201501-AA3-EV01_Mapa_Mental_Violacion_Derechos.docx
+- Paquete ZIP Oficial de Entrega: KARENCAMPO_210201501_AA3_EV01_GUIA11.zip
+
+CONTENIDO DEL MAPA MENTAL (OIT - CIDH - CP):
+- Hoja 1: Mapa mental radial sobre violación de derechos del trabajo y acciones
+  de protección en los sistemas OIT (Universal), CIDH/Corte IDH (Interamericano)
+  y Constitución Política de Colombia (Nacional: Derecho de Petición, Tutela,
+  MinTrabajo/Juez, creación de sindicato y pliego de peticiones).
+- Hoja 2: Lluvia de ideas (en qué consiste, origen histórico y ante quién se
+  exige), línea de tiempo del devenir histórico (IE-GA11-210201501-AA3-EV01)
+  y rutas paso a paso de activación jurídica y colectiva.
+================================================================================
