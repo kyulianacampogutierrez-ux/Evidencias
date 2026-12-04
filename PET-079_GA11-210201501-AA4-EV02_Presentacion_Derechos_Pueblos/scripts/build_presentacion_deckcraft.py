@@ -265,7 +265,7 @@ def build_deck() -> list[str]:
         88,
         "Evidencia: GA11-210201501-AA4-EV02 — Presentación\n"
         "Competencia: 210201501 Derechos Fundamentales en el Trabajo\n"
-        "Aprendiz: Karen Yuliana Campo  |  Programa: ADSO (Código 228118)\n"
+        "Aprendiz: Karen Yuliana Campo  |  Programa: ADSO (Ficha 3186681)\n"
         "Lugar y fecha: Popayán, Cauca  ·  Diciembre de 2026",
         size=10.8,
         color="#E2E8F0",
