@@ -1,0 +1,39 @@
+================================================================================
+SERVICIO NACIONAL DE APRENDIZAJE - SENA
+CENTRO DE TELEINFORMÁTICA Y PRODUCCIÓN INDUSTRIAL (CTPI) - REGIONAL CAUCA
+TECNÓLOGO EN ANÁLISIS Y DESARROLLO DE SOFTWARE (ADSO) - FICHA: 3186681
+================================================================================
+EVIDENCIA: GA11-210201501-AA2-EV03: Gráfico sobre la negociación colectiva.
+COMPETENCIA: 210201501 - Ejercer derechos fundamentales del trabajo en el marco de
+             la Constitución Política y los convenios internacionales.
+ACTIVIDAD: GA11-210201501-AA2 - Reconocer los derechos humanos laborales, con
+           base en el estudio de los derechos humanos y fundamentales en el trabajo.
+FASE DEL PROYECTO: Fase 5 - Evaluación
+APRENDIZ: Karen Yuliana Campo
+MUNICIPIO / REGIÓN: Popayán, Cauca, Colombia
+================================================================================
+
+ENLACE AL REPOSITORIO OFICIAL GITHUB:
+https://github.com/kyulianacampogutierrez-ux/Evidencias/tree/main/PET-072_GA11-210201501-AA2-EV03_Grafico_Negociacion_Colectiva
+
+CARPETA LOCAL DE ARTEFACTOS Y ENTREGA ZAJUNA:
+file:///home/danilo/Escritorio/Karen/SENA/ENTREGA_ZAJUNA_GA11-210201501-AA2-EV03/
+
+ARCHIVO PRINCIPAL EXIGIDO POR LA GUÍA 11 (.JPG):
+- Gráfico completo en 1 hoja (.JPG): GA11-210201501-AA2-EV03_Grafico_Negociacion_Colectiva.jpg
+- Versión dividida en 2 hojas (.JPG):
+  * Hoja_1_Tipos_y_Caracteristicas_Negociacion.jpg
+  * Hoja_2_Finalidad_OIT_y_Estrategia.jpg
+- Respaldo PDF (2 hojas): GA11-210201501-AA2-EV03_Grafico_Negociacion_Colectiva.pdf
+- Paquete ZIP de entrega: KARENCAMPO_210201501_AA2_EV03_GUIA11.zip
+
+PREGUNTAS RESUELTAS EN EL GRÁFICO:
+1. ¿Qué tipos de negociación existen? (Distributiva vs. Integrativa; Convención
+   colectiva, Pacto colectivo, Acuerdo sector público y Contrato sindical).
+2. ¿Cuáles son las características de la negociación colectiva? (Voluntariedad,
+   bilateralidad, proceso reglado, fuerza vinculante y progresividad).
+3. ¿Cuál es la finalidad de la negociación colectiva? (Condiciones dignas,
+   equilibrio de poder, paz laboral y sostenibilidad/productividad).
+4. ¿Qué promueve la OIT? (Convenios 98, 151 y 154, diálogo social tripartito).
+5. Estrategia práctica y mecanismos de protección (IE-GA11-210201501-AA2-EV03).
+================================================================================
