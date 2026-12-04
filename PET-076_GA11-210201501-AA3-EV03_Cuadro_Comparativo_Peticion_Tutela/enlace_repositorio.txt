@@ -1,0 +1,33 @@
+================================================================================
+SERVICIO NACIONAL DE APRENDIZAJE - SENA
+CENTRO DE TELEINFORMÁTICA Y PRODUCCIÓN INDUSTRIAL (CTPI) - REGIONAL CAUCA
+TECNÓLOGO EN ANÁLISIS Y DESARROLLO DE SOFTWARE (ADSO) - FICHA: 3186681
+================================================================================
+EVIDENCIA: GA11-210201501-AA3-EV03: Cuadro comparativo sobre el derecho de
+           petición y la acción de tutela (incluye Queja).
+COMPETENCIA: 210201501 - Ejercer derechos fundamentales del trabajo en el marco de
+             la Constitución Política y los convenios internacionales.
+ACTIVIDAD: GA11-210201501-AA3 - Establecer la importancia de los derechos de los
+           pueblos, de la solidaridad y la paz, de acuerdo con los indicadores
+           de desarrollo humano.
+FASE DEL PROYECTO: Fase 5 - Evaluación
+APRENDIZ: Karen Yuliana Campo
+MUNICIPIO / REGIÓN: Popayán, Cauca, Colombia
+================================================================================
+
+ENLACE AL REPOSITORIO OFICIAL GITHUB:
+https://github.com/kyulianacampogutierrez-ux/Evidencias/tree/main/PET-076_GA11-210201501-AA3-EV03_Cuadro_Comparativo_Peticion_Tutela
+
+CARPETA LOCAL DE ARTEFACTOS Y ENTREGA ZAJUNA:
+file:///home/danilo/Escritorio/Karen/SENA/ENTREGA_ZAJUNA_GA11-210201501-AA3-EV03/
+
+ARCHIVO PRINCIPAL EXIGIDO POR LA GUÍA 11 (.JPG):
+- Cuadro comparativo completo en 1 hoja (.JPG):
+  GA11-210201501-AA3-EV03_Cuadro_Comparativo_Peticion_Tutela_Queja.jpg
+- Versión dividida en 2 hojas (.JPG):
+  * Hoja_1_Cuadro_Comparativo_Mecanismos.jpg
+  * Hoja_2_Presentacion_Aplicacion_y_Contexto.jpg
+- Respaldo PDF (2 hojas):
+  GA11-210201501-AA3-EV03_Cuadro_Comparativo_Peticion_Tutela_Queja.pdf
+- Paquete ZIP de entrega: KARENCAMPO_210201501_AA3_EV03_GUIA11.zip
+================================================================================
