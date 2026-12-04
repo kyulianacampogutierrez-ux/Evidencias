@@ -1,0 +1,39 @@
+================================================================================
+SERVICIO NACIONAL DE APRENDIZAJE - SENA
+CENTRO DE TELEINFORMÁTICA Y PRODUCCIÓN INDUSTRIAL (CTPI) - REGIONAL CAUCA
+TECNÓLOGO EN ANÁLISIS Y DESARROLLO DE SOFTWARE (ADSO) - FICHA: 3186681
+================================================================================
+EVIDENCIA: GA11-210201501-AA2-EV04: Infografía sobre la huelga.
+COMPETENCIA: 210201501 - Ejercer derechos fundamentales del trabajo en el marco de
+             la Constitución Política y los convenios internacionales.
+ACTIVIDAD: GA11-210201501-AA2 - Reconocer los derechos humanos laborales, con
+           base en el estudio de los derechos humanos y fundamentales en el trabajo.
+FASE DEL PROYECTO: Fase 5 - Evaluación
+APRENDIZ: Karen Yuliana Campo
+MUNICIPIO / REGIÓN: Popayán, Cauca, Colombia
+================================================================================
+
+ENLACE AL REPOSITORIO OFICIAL GITHUB:
+https://github.com/kyulianacampogutierrez-ux/Evidencias/tree/main/PET-073_GA11-210201501-AA2-EV04_Infografia_Huelga
+
+CARPETA LOCAL DE ARTEFACTOS Y ENTREGA ZAJUNA:
+file:///home/danilo/Escritorio/Karen/SENA/ENTREGA_ZAJUNA_GA11-210201501-AA2-EV04/
+
+ARCHIVO PRINCIPAL EXIGIDO POR LA GUÍA 11 (.JPG):
+- Infografía completa en 1 hoja (.JPG): GA11-210201501-AA2-EV04_Infografia_Derecho_Huelga.jpg
+- Versión dividida en 2 hojas (.JPG):
+  * Hoja_1_Que_Es_y_Condiciones_Huelga.jpg
+  * Hoja_2_Normas_Efectos_y_Proteccion.jpg
+- Respaldo PDF (2 hojas): GA11-210201501-AA2-EV04_Infografia_Derecho_Huelga.pdf
+- Paquete ZIP de entrega: KARENCAMPO_210201501_AA2_EV04_GUIA11.zip
+
+PREGUNTAS RESUELTAS EN LA INFOGRAFÍA:
+1. ¿Qué es el derecho a la huelga? (Art. 56 C.P., Art. 429 CST, huelga imputable al empleador).
+2. ¿Cuáles son las condiciones para el ejercicio del derecho a la huelga? (6 requisitos
+   legales Arts. 430-451 CST: no ser servicio esencial, pliego, arreglo directo 20+20 días,
+   votación secreta/mayoritaria en 10 días hábiles, espera 2-10 días, desarrollo pacífico).
+3. ¿Cuáles son las normas nacionales e internacionales que amparan la huelga?
+   (C.P. Arts. 39, 55, 56, 93; CST; Ley 1210/2008; Convenios 87, 98 y 154 OIT; PIDESC;
+   Protocolo de San Salvador).
+4. Efectos laborales, prohibición de reemplazo y mecanismos de protección (IE-GA11-210201501-AA2-EV04).
+================================================================================
