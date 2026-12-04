@@ -1,0 +1,37 @@
+================================================================================
+SERVICIO NACIONAL DE APRENDIZAJE - SENA
+CENTRO DE TELEINFORMÁTICA Y PRODUCCIÓN INDUSTRIAL (CTPI) - REGIONAL CAUCA
+TECNÓLOGO EN ANÁLISIS Y DESARROLLO DE SOFTWARE (ADSO) - FICHA: 3186681
+================================================================================
+EVIDENCIA: GA11-210201501-AA2-EV01: Informe sobre trabajo decente, ciudadanía
+           laboral, derechos individuales y colectivos en el trabajo.
+COMPETENCIA: 210201501 - Ejercer derechos fundamentales del trabajo en el marco de
+             la Constitución Política y los convenios internacionales.
+ACTIVIDAD: GA11-210201501-AA2 - Reconocer los derechos humanos laborales, con
+           base en el estudio de los derechos humanos y fundamentales en el trabajo.
+FASE DEL PROYECTO: Fase 5 - Evaluación
+APRENDIZ: Karen Yuliana Campo
+MUNICIPIO / REGIÓN: Popayán, Cauca, Colombia
+================================================================================
+
+ENLACE AL REPOSITORIO OFICIAL GITHUB:
+https://github.com/kyulianacampogutierrez-ux/Evidencias/tree/main/PET-070_GA11-210201501-AA2-EV01_Informe_Trabajo_Decente_Ciudadania
+
+CARPETA LOCAL DE ARTEFACTOS Y ENTREGA ZAJUNA:
+file:///home/danilo/Escritorio/Karen/SENA/ENTREGA_ZAJUNA_GA11-210201501-AA2-EV01/
+
+DOCUMENTOS ENTREGABLES DE LA EVIDENCIA:
+- PDF Formal Maquetado: GA11-210201501-AA2-EV01_Informe_Trabajo_Decente_Ciudadania.pdf
+- Documento Word Editable: GA11-210201501-AA2-EV01_Informe_Trabajo_Decente_Ciudadania.docx
+- Documento Fuente en Markdown: INFORME_TRABAJO_DECENTE_CIUDADANIA.md
+- Paquete ZIP Oficial de Entrega: KARENCAMPO_210201501_AA2_EV01_GUIA11.zip
+
+BLOQUES DESARROLLADOS (GUÍA 11 GFPI-F-135 V02 / IE-GA11-210201501-AA2-EV01):
+1. Trabajo decente y trabajo digno (1.1 a 1.6) con casos locales en Popayán.
+2. Ciudadanía como forma de vida (Giraldo-Zuluaga, 2015), habilidades y paz (2.1 a 2.3).
+3. Ciudadanía laboral, sindicatos y posesión de derechos (3.1 a 3.3).
+4. Los derechos fundamentales en el trabajo según la OIT (4.1 a 4.7).
+5. Derecho laboral individual según Cartilla CEIPA y CST (5.1 a 5.6), con
+   prestaciones económicas/sociales, evaluación de mecanismos de protección y
+   estrategias de negociación en dos casos de Popayán.
+================================================================================
