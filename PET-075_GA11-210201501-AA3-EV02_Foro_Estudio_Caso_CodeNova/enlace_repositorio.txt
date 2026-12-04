@@ -1,0 +1,32 @@
+================================================================================
+SERVICIO NACIONAL DE APRENDIZAJE - SENA
+CENTRO DE TELEINFORMÁTICA Y PRODUCCIÓN INDUSTRIAL (CTPI) - REGIONAL CAUCA
+TECNÓLOGO EN ANÁLISIS Y DESARROLLO DE SOFTWARE (ADSO) - FICHA: 3186681
+================================================================================
+EVIDENCIA: GA11-210201501-AA3-EV02: Foro estudio de caso (CodeNova S.A.S.).
+COMPETENCIA: 210201501 - Ejercer derechos fundamentales del trabajo en el marco de
+             la Constitución Política y los convenios internacionales.
+ACTIVIDAD: GA11-210201501-AA3 - Establecer la importancia de los derechos de los
+           pueblos, de la solidaridad y la paz, de acuerdo con los indicadores
+           de desarrollo humano.
+FASE DEL PROYECTO: Fase 5 - Evaluación
+APRENDIZ: Karen Yuliana Campo
+MUNICIPIO / REGIÓN: Popayán, Cauca, Colombia
+================================================================================
+
+ENLACE AL REPOSITORIO OFICIAL GITHUB:
+https://github.com/kyulianacampogutierrez-ux/Evidencias/tree/main/PET-075_GA11-210201501-AA3-EV02_Foro_Estudio_Caso_CodeNova
+
+CARPETA LOCAL DE ARTEFACTOS Y ENTREGA ZAJUNA:
+file:///home/danilo/Escritorio/Karen/SENA/ENTREGA_ZAJUNA_GA11-210201501-AA3-EV02/
+
+DOCUMENTOS ENTREGABLES DE LA EVIDENCIA:
+- Cartelera Digital (PNG / JPG):
+  * GA11-210201501-AA3-EV02_Cartelera_Digital_CodeNova.png
+  * GA11-210201501-AA3-EV02_Cartelera_Digital_CodeNova.jpg
+- PDF Formal Maquetado: GA11-210201501-AA3-EV02_Foro_Estudio_Caso_CodeNova.pdf
+- Documento Word Editable: GA11-210201501-AA3-EV02_Foro_Estudio_Caso_CodeNova.docx
+- Documento Fuente en Markdown: FORO_ESTUDIO_CASO_CODENOVA.md
+- Texto Listo para Foro y Réplicas: FORO_PUBLICACION_ZAJUNA.txt
+- Paquete ZIP Oficial de Entrega: KARENCAMPO_210201501_AA3_EV02_GUIA11.zip
+================================================================================

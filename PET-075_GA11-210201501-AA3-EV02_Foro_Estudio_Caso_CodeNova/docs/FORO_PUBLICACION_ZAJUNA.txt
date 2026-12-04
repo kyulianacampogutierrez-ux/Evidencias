@@ -1,0 +1,48 @@
+================================================================================
+TEXTO LISTO PARA PUBLICAR EN EL FORO ZAJUNA (GA11-210201501-AA3-EV02)
+Caso: CodeNova Soluciones Digitales S.A.S. | Aprendiz: Karen Yuliana Campo
+================================================================================
+
+Cordial saludo apreciado(a) instructor(a) y compañeros(as).
+
+Con base en el análisis del caso CodeNova Soluciones Digitales S.A.S. y la normativa laboral colombiana vigente en 2026, comparto nuestras respuestas y la cartelera digital adjunta:
+
+1. ¿CUÁLES SON LOS DERECHOS DE LOS TRABAJADORES QUE NO SE CUMPLEN?
+En el caso se vulneran siete derechos fundamentales e irrenunciables (Art. 53 C.P. y Art. 14 CST):
+a) Jornada máxima legal y pago de trabajo suplementario: las jornadas de 10 a 12 horas diarias exceden la jornada máxima vigente de 42 horas semanales (Ley 2101 de 2021) y el límite de 2 horas extras diarias / 12 semanales (Art. 22 Ley 50/1990), sin pago de recargos (Arts. 158–168 CST).
+b) Descanso obligatorio en fines de semana y recargos dominicales/festivos: trabajar en sábados y domingos sin compensatorio ni recargo dominical del 90% vigente en 2026 (Arts. 172–179 CST; Ley 2466/2025).
+c) Pago oportuno del salario, mínimo vital y auxilio de transporte: los retrasos salariales vulneran el Art. 53 C.P. y Art. 134 CST; además, salarios de $1.800.000 (inferiores a 2 SMLMV = $3.501.810) tienen derecho al auxilio de transporte ($249.095).
+d) Vacaciones anuales remuneradas: negar 15 días hábiles de descanso tras varios años de servicio viola los Arts. 186–192 CST.
+e) Prestaciones sociales oportunas: incumplimiento de prima de servicios (Art. 306 CST), cesantías (Art. 249 CST), intereses del 12% (Ley 52/1975) y dotación (Art. 230 CST).
+f) Seguridad social integral (EPS, pensión y ARL): los aprendices y trabajadores desconocen su afiliación y han asumido gastos médicos propios (Art. 48 C.P., Ley 100/1993 y Art. 30 Ley 789/2002).
+g) Naturaleza formativa del contrato de aprendizaje (Contrato Realidad): asignarles responsabilidades plenas de desarrollador contratado desnaturaliza el aprendizaje (Art. 53 C.P. y Art. 23 CST). Además, la excusa empresarial de «compromisos con clientes» es nula porque el trabajador no asume los riesgos del negocio (Art. 28 CST).
+
+2. ¿CUÁLES SON SUS RESPECTIVAS CUANTÍAS? (Parámetros 2026: SMLMV $1.750.905 | Aux. Transporte $249.095 | Jornada 42 h = divisor 210 h/mes)
+Para un auxiliar con salario de $1.800.000:
+- Valor hora ordinaria ($1.800.000 / 210): $8.571.
+- Hora extra diurna (+25%): $10.714 | Hora extra nocturna (+75%, desde 7 p. m.): $15.000 | Hora dominical diurna (+90%): $16.286.
+- Ejemplo mensual de trabajo suplementario omitido (60 h extras diurnas + 2 domingos de 7 h): $642.840 + $228.004 = $870.844/mes (sin contar horas nocturnas).
+- Auxilio de transporte (si se omite): $249.095/mes ($2.989.140/año).
+- Prestaciones sociales anuales sobre base $2.049.095 ($1.800.000 + $249.095):
+  * Prima de servicios: $2.049.095/año ($170.758/mes).
+  * Cesantías: $2.049.095/año ($170.758/mes).
+  * Intereses a las cesantías (12%): $245.891/año ($20.491/mes).
+- Vacaciones anuales (15 días hábiles sobre salario base $1.800.000): $900.000 por cada año pendiente ($75.000/mes).
+- Consolidado mínimo estimado por auxiliar (escenario base): ~$1.556.946 mensuales (~$18.683.352 al año) más eventual sanción moratoria de 1 día de salario ($60.000/día, Art. 65 CST y Art. 99 Ley 50/1990).
+- Aprendices afectados: reembolso del 100% de los gastos médicos asumidos + aportes omitidos a EPS/ARL + nivelación salarial a $1.800.000 (diferencia entre $49.095 y $486.821/mes frente a apoyo de 100% o 75% SMLMV) y prestaciones completas por contrato realidad.
+
+Adjunto nuestra cartelera digital resumen del caso y conclusiones. Quedo atenta a debatir sus aportes.
+
+Cordialmente,
+Karen Yuliana Campo
+Aprendiz ADSO — Ficha 3186681 | SENA CTPI Popayán
+
+--------------------------------------------------------------------------------
+MODELOS DE REALIMENTACIÓN A COMPAÑEROS EN EL FORO
+--------------------------------------------------------------------------------
+[Réplica 1]
+Cordial saludo compañero(a) [Nombre]. Muy acertada tu identificación de los derechos vulnerados en CodeNova S.A.S., especialmente la desnaturalización del contrato de aprendizaje. Como complemento a las cuantías, vale tener presente que desde el 15 de julio de 2026 la jornada máxima en Colombia bajó a 42 horas semanales (divisor de 210 horas/mes según Ley 2101/2021) y el recargo dominical vigente es del 90%, por lo que sobre $1.800.000 la hora ordinaria equivale a $8.571 y cada hora dominical diurna a $16.286.
+
+[Réplica 2]
+Hola compañero(a) [Nombre], excelente análisis del caso. Coincido en que la presión de los clientes no justifica desconocer el Art. 28 CST ni el Art. 53 C.P. Frente a los aprendices que asumieron gastos médicos por su cuenta, la vía más rápida es radicar Derecho de Petición exigiendo planillas de EPS/ARL y, si persiste la desprotección o mora salarial que afecte el mínimo vital, acudir a la Acción de Tutela y denunciar ante el Ministerio del Trabajo y el SENA.
+================================================================================
